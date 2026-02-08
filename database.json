@@ -1,0 +1,150 @@
+{
+  "/": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "NavbarBlock",
+        "props": {
+          "logo": "/placeholder-logo.png",
+          "backgroundColor": "#c83814",
+          "textColor": "#FFFFFF",
+          "menuItems": [
+            {
+              "title": "صفحه اصلی",
+              "link": "#"
+            },
+            {
+              "title": "بلاگ",
+              "link": "#"
+            },
+            {
+              "title": "درباره ما",
+              "link": "#"
+            },
+            {
+              "title": "تماس با ما",
+              "link": "#"
+            }
+          ],
+          "showCategoryMenu": true,
+          "categoryTitle": "دسته بندی محصولات",
+          "showSearchIcon": true,
+          "showCartIcon": true,
+          "showUserIcon": true,
+          "userButtonText": "ورود | ثبت نام",
+          "id": "NavbarBlock-98239299-1df6-4b71-8888-7612118e9f2e"
+        }
+      },
+      {
+        "type": "HeadingBlock",
+        "props": {
+          "title": "عنوان جدید",
+          "textColor": "#770909",
+          "backgroundColor": "transparent",
+          "fontBox": "{\"fontFamily\":\"var(--font-iranSans), sans-serif\",\"fontSize\":\"28px\",\"fontWeight\":\"700\"}",
+          "textAlign": "right",
+          "id": "HeadingBlock-81bc0dea-cf05-4878-8a09-b54f90163d71"
+        }
+      },
+      {
+        "type": "TextAreaBlock",
+        "props": {
+          "content": "این یک متن نمونه است. لطفا آن را ویرایش کنید.",
+          "textColor": "#000000",
+          "backgroundColor": "#ffffff",
+          "fontBox": "{\"fontFamily\":\"var(--font-iranSans), sans-serif\",\"fontSize\":\"16px\",\"fontWeight\":\"400\"}",
+          "padding": "24px",
+          "textAlign": "right",
+          "id": "TextAreaBlock-b2a6665c-805a-4abb-9360-a0ddc9bdfc79"
+        }
+      },
+      {
+        "type": "FooterBlock",
+        "props": {
+          "companyName": "نام شرکت",
+          "companyDescription": "توضیحات شرکت در اینجا قرار می‌گیرد. این متن به صورت پیش‌فرض نمایش داده می‌شود و می‌توانید آن را تغییر دهید.",
+          "primaryColor": "#0D66BD",
+          "backgroundOpacity": "rgba(13, 102, 189, 0.1)",
+          "textColor": "#FFFFFF",
+          "quickLinks": [
+            {
+              "label": "محصولات",
+              "link": "#"
+            },
+            {
+              "label": "مقالات ما",
+              "link": "#"
+            },
+            {
+              "label": "پرفروش ها",
+              "link": "#"
+            },
+            {
+              "label": "جدید ترین ها",
+              "link": "#"
+            }
+          ],
+          "address": "آدرس شرکت در اینجا قرار می‌گیرد.",
+          "phoneNumbers": [
+            {
+              "label": "(واحد فروش)",
+              "number": "021-12346789"
+            },
+            {
+              "label": "(واحد خدمات پس از فروش)",
+              "number": "021-12345678"
+            }
+          ],
+          "socialLinks": [
+            {
+              "type": "instagram",
+              "link": "#"
+            },
+            {
+              "type": "twitter",
+              "link": "#"
+            },
+            {
+              "type": "telegram",
+              "link": "#"
+            },
+            {
+              "type": "linkedin",
+              "link": "#"
+            }
+          ],
+          "certifications": [
+            {
+              "image": "/placeholder-certification.png",
+              "alt": "گواهی 1"
+            },
+            {
+              "image": "/placeholder-certification.png",
+              "alt": "گواهی 2"
+            }
+          ],
+          "copyrightText": "کلیه حقوق این سایت متعلق به شرکت می‌باشد. Copyright 1403",
+          "id": "FooterBlock-d81d68d5-18f8-4532-9919-dcbe8f15cf8f"
+        }
+      }
+    ],
+    "zones": {}
+  },
+  "/about": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "HeadingBlock",
+        "props": {
+          "title": "about",
+          "id": "HeadingBlock-261585f3-c50e-4816-a79d-916bd032b628"
+        }
+      }
+    ],
+    "zones": {}
+  }
+}

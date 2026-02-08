@@ -1,0 +1,113 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# ================================
+# DEPENDENCIES
+# ================================
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+.yarn/cache/
+.pnpm-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ================================
+# NEXT.JS & BUILD
+# ================================
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+
+# ================================
+# TESTING
+# ================================
+coverage/
+.nyc_output
+*.lcov
+
+# ================================
+# DEBUG & LOGS
+# ================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+*.log
+
+# ================================
+# ENVIRONMENT VARIABLES
+# ================================
+.env
+.env.local
+.env.*.local
+.env.production.local
+.env.development.local
+.env.test.local
+
+# ================================
+# IDE & EDITORS
+# ================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-workspace
+*.sublime-project
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# ================================
+# OS FILES
+# ================================
+Thumbs.db
+.DS_Store
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# ================================
+# DOCKER
+# ================================
+docker-compose.override.yml
+
+# ================================
+# OTHER
+# ================================
+*.bak
+.history/
+.voltarc
+*.log
+logs/
+tmp/
+temp/
+.tmp/
+.temp/
+.cache/

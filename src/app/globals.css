@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* default font (IranSans) */
+* {
+	list-style: none;
+}
+::-webkit-scrollbar {
+	width: 2px;
+	height: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+	width: 30px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+	background: #e7e7e7;
+	border-radius: 8px;
+	height: 20px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+	background: #717171;
+}
+
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.no-spinner {
+  -moz-appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* Custom styles to hide scrollbar for WebKit browsers */
+.hide-scrollbar::-webkit-scrollbar {
+	width: 0.1em;
+}
+
+.hide-scrollbar::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+.hide-scrollbar::-webkit-scrollbar-thumb {
+	background-color: transparent;
+	border: none;
+}
+
+.no-arrows::-webkit-inner-spin-button,
+.no-arrows::-webkit-outer-spin-button {
+	-webkit-appearance: none;
+	margin: 0;
+}
+
+.no-arrows {
+	-moz-appearance: textfield;
+}
+input[type='color'] {
+	-webkit-appearance: none;
+	border: none;
+}
+input[type='color']::-webkit-color-swatch-wrapper {
+	padding: 0;
+}
+input[type='color']::-webkit-color-swatch {
+	border: none;
+}
+.clipPath {
+	clippath: polygon(0 0, 100% 0, 85% 100%, 15% 100%);
+}
+.shadowHover:hover {
+	box-shadow: 0px 10px 10px -1px rgba(1, 1, 1, 0.2);
+}
+.shadow {
+	box-shadow: 0px 10px 12px -1px rgba(1, 1, 1, 0.5);
+}
+.hoverText:hover p {
+	color: #03dc8e;
+	transition: all 0.3s;
+}
+.clipPath {
+	clippath: polygon(0 16%, 100% 0, 100% 100%, 0% 100%);
+}
+.clipPathPhone {
+	clippath: polygon(0 9%, 100% 0, 100% 100%, 0% 100%);
+}
+/* Hide scrollbar for Chrome, Safari, and Edge */
+.hide-scrollbar::-webkit-scrollbar {
+	display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.hide-scrollbar {
+	scrollbar-width: none;
+	-ms-overflow-style: none; /* IE and Edge */
+}

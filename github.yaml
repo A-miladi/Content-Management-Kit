@@ -1,0 +1,22 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v2
+
+    - name: Set up Docker
+      run: |
+        docker build -t my-site-builder .
+        docker-compose up -d
+
+    - name: Deploy to Server
+      run: |
+        ssh ubuntu@188.121.102.176 "cd /path/to/project && git pull && docker-compose up -d"
